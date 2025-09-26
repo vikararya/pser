@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Klub PSER</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f9fafb;
+      color: #ff0000;
+      line-height: 1.6;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 80vh;
+  background: url("img/pser.jpeg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.55);
+    }
+    .hero-content {
+      position: relative;
+      text-align: center;
+      z-index: 1;
+    }
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .hero-content p {
+      font-size: 1.2rem;
+      font-weight: 300;
+    }
+
+    /* Container General */
+    .container {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      color: #1b5e20;
+    }
+
+    /* Tentang Klub */
+.about {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  text-align: center;
+}
+.about p { color: #555; }
+
+/* Foto tim */
+.about-img {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 1.5rem;
+  display: block;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.about-img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+
+    /* Pitch pakai gambar lokal */
+.pitch {
+  background: url("img/lpgn.jpg") center/cover no-repeat;
+  width: 100%;
+  max-width: 900px;
+  height: 520px;
+  margin: 2rem auto;
+  position: relative;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  overflow: hidden;
+}
+
+/* Player */
+.player {
+  position: absolute;
+  background: rgba(27, 94, 32, 0.9);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+  transition: transform 0.2s, background 0.2s;
+}
+.player:hover {
+  transform: scale(1.1);
+  background: #1b5e20;
+  cursor: pointer;
+}
+
+/* Posisi Formasi 4-3-3 */
+.gk { bottom: 20px; left: 50%; transform: translateX(-50%); }
+.df1 { bottom: 120px; left: 15%; }
+.df2 { bottom: 120px; left: 35%; }
+.df3 { bottom: 120px; left: 65%; }
+.df4 { bottom: 120px; left: 85%; }
+.mf1 { bottom: 260px; left: 25%; }
+.mf2 { bottom: 260px; left: 50%; transform: translateX(-50%); }
+.mf3 { bottom: 260px; left: 75%; }
+.fw1 { top: 40px; left: 20%; }
+.fw2 { top: 40px; left: 50%; transform: translateX(-50%); }
+.fw3 { top: 40px; left: 80%; }
+
+    /* Cadangan */
+    .subs {
+      background: white;
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+    .subs ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+    }
+    .subs li {
+      background: #f1f8e9;
+      padding: 0.8rem;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: 500;
+      color: #2e7d32;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 1.2rem;
+      margin-top: 3rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero { height: 60vh; }
+      .hero-content h1 { font-size: 2rem; }
+      .player { width: 45px; height: 45px; font-size: 0.7rem; }
+      .pitch { height: 420px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>PSER</h1>
+      <p>Semangat • Sportivitas • Solidaritas</p>
+    </div>
+  </section>
+
+  <div class="container">
+   <!-- Tentang Klub -->
+<section class="about">
+  <h2 class="section-title">Tentang Klub</h2>
+  <img src="img/pser.jpeg" alt="Foto Tim PSER" class="about-img">
+  <p>
+    PSER adalah klub sepak bola dari RT 06 RW 02 Desa Tambakboyo, berdiri sejak 2023
+  </p>
+</section>
+
+
+   <!-- Formasi -->
+<section>
+  <h2 class="section-title">Starting XI (Formasi 4-3-3)</h2>
+  <div class="pitch">
+    <div class="player gk">Maula</div>
+    <div class="player df1">Hudi</div>
+    <div class="player df2">Vikri</div>
+    <div class="player df3">Bojol</div>
+    <div class="player df4">Yasin</div>
+    <div class="player mf1">Lutfi</div>
+    <div class="player mf2">Eka</div>
+    <div class="player mf3">Bagus</div>
+    <div class="player fw1">Arya</div>
+    <div class="player fw2">Uun</div>
+    <div class="player fw3">Adam</div>
+  </div>
+</section>
+
+    <!-- Cadangan -->
+    <section>
+      <h2 class="section-title"> </h2>
+      <div class="subs">
+        <ul>
+          <li>Fahmi</li>
+          <li>Ilham</li>
+          <li>Ahmad</li>
+          <li>Kahfi</li>
+          <li>Dandi</li>
+                    <li>Rajud</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 PSER.</p>
+  </footer>
+
+</body>
+</html>
